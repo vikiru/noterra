@@ -1,16 +1,18 @@
 'use client';
 
+import type z from 'zod';
+
 import { useUser } from '@clerk/nextjs';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useRouter } from 'next/navigation';
 import { useForm } from 'react-hook-form';
 import { toast } from 'sonner';
-import type z from 'zod';
+
+import type { UserCreate } from '@/user/types/user';
 
 import { DASHBOARD_ROUTE } from '@/constants/route';
 import { createUser } from '@/features/user/actions/user';
 import { onboardingSchema } from '@/schema/onboardingSchema';
-import type { UserCreate } from '@/user/types/user';
 
 export function useOnboarding() {
   const { user, isLoaded } = useUser();

@@ -1,15 +1,15 @@
-@import "tailwindcss";
-@import "tw-animate-css";
-@import "@clerk/themes/shadcn.css";
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@clerk/themes/shadcn.css';
 
 @custom-variant dark (&:is(.dark *));
 @plugin "@tailwindcss/typography";
 
 /* Debug Screen Sizes during development (add `debug-screens` to the html tag) */
 @plugin "tailwindcss-debug-screens" {
-  classname: "debug-screens";
-  position: "bottom, left";
-  prefix: "screen: ";
+  classname: 'debug-screens';
+  position: 'bottom, left';
+  prefix: 'screen: ';
 }
 
 :root {
@@ -131,16 +131,16 @@ body {
   }
 
   /* Override MermaidJS label for diagrams */
-  pre[data-processed="true"] {
+  pre[data-processed='true'] {
     background-color: transparent !important;
   }
 
   /* hide mermaid errors */
-  div[id^="dmermaid-"]:has(svg[aria-roledescription="error"]) {
+  div[id^='dmermaid-']:has(svg[aria-roledescription='error']) {
     display: none !important;
   }
 
-  svg[aria-roledescription="error"] {
+  svg[aria-roledescription='error'] {
     display: none !important;
   }
 
@@ -150,7 +150,7 @@ body {
   }
 
   /* Hide the cluster rect */
-  [id^="mermaid-"] .cluster rect {
+  [id^='mermaid-'] .cluster rect {
     display: none;
   }
 
@@ -160,8 +160,8 @@ body {
     #note-ctr #dropdown-menu,
     #note-ctr #dropdown-menu *,
     header,
-    div[id^="dmermaid-"]:has(svg[aria-roledescription="error"]),
-    svg[aria-roledescription="error"] {
+    div[id^='dmermaid-']:has(svg[aria-roledescription='error']),
+    svg[aria-roledescription='error'] {
       display: none !important;
     }
 
@@ -184,7 +184,7 @@ body {
     }
 
     /* dark mode reset */
-    *[class*="dark:"],
+    *[class*='dark:'],
     :root.dark & {
       color: #000 !important;
       background: none !important;
@@ -301,7 +301,7 @@ body {
       color: #000 !important;
     }
 
-    [id^="mermaid-"] .cluster rect {
+    [id^='mermaid-'] .cluster rect {
       display: none !important;
     }
 

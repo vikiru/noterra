@@ -13,29 +13,29 @@ type ActivityFeedItemProps = {
 
 export function ActivityFeedItem({ item }: ActivityFeedItemProps) {
   return (
-    <div className="flex items-center justify-between p-2 rounded-md hover:bg-muted/50 transition-colors group">
+    <div className="hover:bg-muted/50 group flex items-center justify-between rounded-md p-2 transition-colors">
       <div className="flex items-center gap-3 overflow-hidden">
         {item.notes > 0 || item.flashcards > 0 ? (
-          <div className="h-8 w-8 rounded bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+          <div className="bg-primary/10 text-primary flex h-8 w-8 shrink-0 items-center justify-center rounded">
             <CheckCircle2 className="h-4 w-4" />
           </div>
         ) : (
-          <div className="h-8 w-8 rounded bg-muted/10 flex items-center justify-center shrink-0 text-muted">
+          <div className="bg-muted/10 text-muted flex h-8 w-8 shrink-0 items-center justify-center rounded">
             <Calendar className="h-4 w-4" />
           </div>
         )}
         {item.notes > 0 || item.flashcards > 0 ? (
-          <span className="font-medium truncate text-sm group-hover:text-primary transition-colors">
+          <span className="group-hover:text-primary truncate text-sm font-medium transition-colors">
             Created {item.notes} note{item.notes !== 1 ? 's' : ''} and {item.flashcards} flashcard
             {item.flashcards !== 1 ? 's' : ''}
           </span>
         ) : (
-          <span className="font-medium truncate text-sm group-hover:text-primary transition-colors">
+          <span className="group-hover:text-primary truncate text-sm font-medium transition-colors">
             No activity recorded on this day
           </span>
         )}
       </div>
-      <div className="flex items-center gap-2 text-xs text-muted-foreground shrink-0">
+      <div className="text-muted-foreground flex shrink-0 items-center gap-2 text-xs">
         <Calendar className="h-3 w-3" />
         {DateTime.fromISO(item.date, { zone: 'local' }).toFormat('MMM d')}
       </div>

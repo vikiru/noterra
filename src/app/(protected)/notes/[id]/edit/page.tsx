@@ -1,5 +1,6 @@
 import { currentUser } from '@clerk/nextjs/server';
 import { notFound, redirect } from 'next/navigation';
+
 import { EditNoteForm } from '@/features/editor/components/EditNoteForm';
 import { findNoteForEditing } from '@/features/notes/data-access/notes';
 import { SIGNIN_ROUTE } from '@/lib/constants/route';

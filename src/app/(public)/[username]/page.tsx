@@ -1,9 +1,11 @@
 import { auth } from '@clerk/nextjs/server';
 import { notFound } from 'next/navigation';
+
+import type { User } from '@/user/types/user';
+
 import { findUserByUsername, getUserProfilePageData } from '@/features/user/data-access/user';
 import { ProfileHeader } from '@/lib/components/profile/ProfileHeader';
 import { ProfileTabs } from '@/lib/components/profile/ProfileTabs';
-import type { User } from '@/user/types/user';
 
 export default async function ProfilePage({ params }: { params: Promise<{ username: string }> }) {
   const { username } = await params;
@@ -25,8 +27,8 @@ export default async function ProfilePage({ params }: { params: Promise<{ userna
   const isOwnProfile = userId === user.clerkId;
 
   return (
-    <div className="container mx-auto px-4 py-8 w-full">
-      <div className="flex flex-col lg:flex-row gap-8">
+    <div className="container mx-auto w-full px-4 py-8">
+      <div className="flex flex-col gap-8 lg:flex-row">
         <ProfileHeader totalCreations={totalCreations} userProfile={userProfile} />
         <ProfileTabs
           activity={activityOverview}

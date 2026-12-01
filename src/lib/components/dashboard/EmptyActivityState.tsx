@@ -1,4 +1,5 @@
 import { History } from 'lucide-react';
+
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from '@/lib/components/ui/empty';
 
 export function EmptyActivityState() {
@@ -6,7 +7,7 @@ export function EmptyActivityState() {
     <div className="py-6">
       <Empty>
         <EmptyMedia>
-          <History className="size-6 text-muted-foreground" />
+          <History className="text-muted-foreground size-6" />
         </EmptyMedia>
         <EmptyHeader>
           <EmptyTitle>No recent activity</EmptyTitle>

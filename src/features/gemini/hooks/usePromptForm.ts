@@ -2,13 +2,15 @@ import { useAuth } from '@clerk/nextjs';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { toast } from 'sonner';
+
+import type { Note } from '@/features/notes/types/notes';
+
 import { createMultipleFlashcards } from '@/features/cards/actions/flashcard';
 import { generateGeminiNote } from '@/features/gemini/actions/generateGeminiNote';
 import { promptSchema } from '@/features/gemini/schema/promptSchema';
 import { constructCards } from '@/features/gemini/utils/constructCards';
 import { constructNote } from '@/features/gemini/utils/constructNote';
 import { createNote } from '@/features/notes/actions/notes';
-import type { Note } from '@/features/notes/types/notes';
 import { NOTES_ROUTE } from '@/lib/constants/route';
 import { validateData } from '@/lib/utils/validateData';
 

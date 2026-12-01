@@ -1,8 +1,10 @@
 'use server';
 import DOMPurify from 'isomorphic-dompurify';
-
 import { revalidatePath } from 'next/cache';
+
 import type { NoteEditorData } from '@/features/editor/types/NoteEditorData';
+import type { Note, NoteCreate } from '@/notes/types/notes';
+
 import {
   findNoteById,
   findNoteWithAuthorById,
@@ -15,7 +17,6 @@ import {
 import { insertNoteSchema } from '@/features/notes/schema/noteSchema';
 import { checkOwnership } from '@/lib/auth';
 import { validateData } from '@/lib/utils/validateData';
-import type { Note, NoteCreate } from '@/notes/types/notes';
 
 export async function createNote(note: NoteCreate) {
   try {

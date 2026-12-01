@@ -1,6 +1,7 @@
 'use client';
 
 import { Link as LinkIcon } from 'lucide-react';
+
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -35,7 +36,7 @@ export function LinkDialog({ open, onOpenChange, initialUrl = '', onSubmit, onRe
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
           <DialogTitle className="flex items-center">
-            <LinkIcon className="w-4 h-4 inline mr-2" />
+            <LinkIcon className="mr-2 inline h-4 w-4" />
             {initialUrl ? 'Edit Link' : 'Insert Link'}
           </DialogTitle>
           <DialogDescription>

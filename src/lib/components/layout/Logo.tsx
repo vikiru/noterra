@@ -1,4 +1,5 @@
 import { Library } from 'lucide-react';
+
 import { cn } from '@/lib/utils/cn';
 
 type LogoProps = {
@@ -11,10 +12,10 @@ type LogoProps = {
 export function Logo({ className, iconSize = 20, textSize = 'text-lg', containerSize = 'h-8 w-8' }: LogoProps) {
   return (
     <div className={cn('flex items-center', className)}>
-      <div className={cn('rounded-lg bg-primary flex items-center justify-center shrink-0', containerSize)}>
+      <div className={cn('bg-primary flex shrink-0 items-center justify-center rounded-lg', containerSize)}>
         <Library className="text-primary-foreground" size={iconSize} />
       </div>
-      <h2 className={cn('font-bold tracking-tight font-logo', textSize)}>Noterra</h2>
+      <h2 className={cn('font-logo font-bold tracking-tight', textSize)}>Noterra</h2>
     </div>
   );
 }

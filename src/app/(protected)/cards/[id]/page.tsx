@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
@@ -15,7 +16,7 @@ export default async function CardDetailsPage({ params }: { params: Promise<{ id
   }
 
   return (
-    <div className="max-w-2xl mx-auto px-4 py-10">
+    <div className="mx-auto max-w-2xl px-4 py-10">
       <Card>
         <CardHeader>
           <CardTitle className="text-xl">Flashcard Details</CardTitle>
@@ -37,12 +38,12 @@ export default async function CardDetailsPage({ params }: { params: Promise<{ id
 
           <div className="flex items-center gap-2">
             <Badge variant="secondary">Note ID</Badge>
-            <span className="text-sm text-muted-foreground">{flashcard.noteId}</span>
+            <span className="text-muted-foreground text-sm">{flashcard.noteId}</span>
           </div>
 
           <Separator />
 
-          <div className="flex justify-between text-xs text-muted-foreground">
+          <div className="text-muted-foreground flex justify-between text-xs">
             <span>Created: {flashcard.createdAt.toLocaleDateString()}</span>
             <span>Updated: {flashcard.updatedAt.toLocaleDateString()}</span>
           </div>

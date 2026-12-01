@@ -4,6 +4,7 @@ import { EditorContent } from '@tiptap/react';
 import { ArrowLeft, Book, Globe, Loader2, Lock, Users } from 'lucide-react';
 import Link from 'next/link';
 import { useState } from 'react';
+
 import { Button } from '@/components/ui/button';
 import { EditorMetadataDialog } from '@/features/editor/components/EditorMetadataDialog';
 import { EditorVisibilityDialog } from '@/features/editor/components/EditorVisibilityDialog';
@@ -55,33 +56,33 @@ export function EditNoteForm({ metadata, visibility }: EditNoteFormProps) {
   });
 
   return (
-    <section className="container mx-auto py-6 max-w-7xl h-[calc(100vh-4rem)]" id="note-edit">
-      <div className="flex flex-col h-full gap-4">
+    <section className="container mx-auto h-[calc(100vh-4rem)] max-w-7xl py-6" id="note-edit">
+      <div className="flex h-full flex-col gap-4">
         <div>
-          <Button asChild className="w-fit -ml-2 mb-2 text-muted-foreground" size="sm" variant="ghost">
+          <Button asChild className="text-muted-foreground mb-2 -ml-2 w-fit" size="sm" variant="ghost">
             <Link href={`/notes/${metadata.noteId}`}>
-              <ArrowLeft className="w-4 h-4 mr-2" />
+              <ArrowLeft className="mr-2 h-4 w-4" />
               Back to Note
             </Link>
           </Button>
 
-          <h1 className="text-2xl font-bold max-w-full mb-2">{title}</h1>
+          <h1 className="mb-2 max-w-full text-2xl font-bold">{title}</h1>
 
-          <div className="flex items-center gap-4 text-sm text-muted-foreground">
+          <div className="text-muted-foreground flex items-center gap-4 text-sm">
             <div className="flex items-center gap-1.5">
-              {visibilityState.isPublic ? <Globe className="w-3.5 h-3.5" /> : <Lock className="w-3.5 h-3.5" />}
+              {visibilityState.isPublic ? <Globe className="h-3.5 w-3.5" /> : <Lock className="h-3.5 w-3.5" />}
               <span>{visibilityState.isPublic ? 'Public' : 'Private'}</span>
             </div>
 
             {visibilityState.isShared && (
               <div className="flex items-center gap-1.5">
-                <Users className="w-3.5 h-3.5" />
+                <Users className="h-3.5 w-3.5" />
                 <span>Shared</span>
               </div>
             )}
 
             <div className="flex items-center gap-1.5">
-              <Book className="w-3.5 h-3.5" />
+              <Book className="h-3.5 w-3.5" />
               <span>Flashcards: {visibilityState.showCards ? 'Visible' : 'Hidden'}</span>
             </div>
           </div>
@@ -101,19 +102,19 @@ export function EditNoteForm({ metadata, visibility }: EditNoteFormProps) {
           </div>
 
           <Button disabled={isPending} onClick={handleSubmit} variant="default">
-            {isPending && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
+            {isPending && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
             Submit Changes
           </Button>
         </div>
 
-        <div className="border border-neutral-200 dark:border-neutral-800 rounded-lg flex flex-col flex-1 overflow-hidden bg-white dark:bg-neutral-950 shadow-sm">
+        <div className="flex flex-1 flex-col overflow-hidden rounded-lg border border-neutral-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-950">
           <TiptapToolbar editor={editor} />
           <div className="flex-1 overflow-y-auto">
             <EditorContent editor={editor} />
           </div>
         </div>
 
-        <div className="text-xs text-neutral-500 text-right">
+        <div className="text-right text-xs text-neutral-500">
           {editor?.storage.characterCount.characters()} characters
         </div>
       </div>

@@ -28,6 +28,7 @@ import {
   Unlink,
 } from 'lucide-react';
 import { useState } from 'react';
+
 import { Separator } from '@/components/ui/separator';
 import { Toggle } from '@/components/ui/toggle';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
@@ -81,7 +82,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
   };
 
   return (
-    <div className="border-b border-neutral-200 dark:border-neutral-800 p-2 flex items-center gap-1 bg-white dark:bg-neutral-950 overflow-x-auto w-full">
+    <div className="flex w-full items-center gap-1 overflow-x-auto border-b border-neutral-200 bg-white p-2 dark:border-neutral-800 dark:bg-neutral-950">
       {/* Headings */}
       <Tooltip>
         <TooltipTrigger asChild>
@@ -126,7 +127,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
         <TooltipContent>Heading 4</TooltipContent>
       </Tooltip>
 
-      <Separator className="h-6 mx-1 shrink-0" orientation="vertical" />
+      <Separator className="mx-1 h-6 shrink-0" orientation="vertical" />
 
       {/* Basic Formatting */}
       <Tooltip>
@@ -214,7 +215,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
         <TooltipContent>Code</TooltipContent>
       </Tooltip>
 
-      <Separator className="h-6 mx-1 shrink-0" orientation="vertical" />
+      <Separator className="mx-1 h-6 shrink-0" orientation="vertical" />
 
       {/* Lists & Quotes */}
       <Tooltip>
@@ -274,7 +275,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
         <TooltipContent>Horizontal Rule</TooltipContent>
       </Tooltip>
 
-      <Separator className="h-6 mx-1 shrink-0" orientation="vertical" />
+      <Separator className="mx-1 h-6 shrink-0" orientation="vertical" />
 
       {/* Script */}
       <Tooltip>
@@ -306,7 +307,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
         <TooltipContent>Superscript</TooltipContent>
       </Tooltip>
 
-      <Separator className="h-6 mx-1 shrink-0" orientation="vertical" />
+      <Separator className="mx-1 h-6 shrink-0" orientation="vertical" />
 
       {/* Links */}
       <Tooltip>
@@ -339,7 +340,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
         <TooltipContent>Unlink</TooltipContent>
       </Tooltip>
 
-      <Separator className="h-6 mx-1 shrink-0" orientation="vertical" />
+      <Separator className="mx-1 h-6 shrink-0" orientation="vertical" />
 
       {/* Alignment */}
       <Tooltip>
@@ -399,7 +400,7 @@ export function TiptapToolbar({ editor }: TiptapToolbarProps) {
         <TooltipContent>Align Justify</TooltipContent>
       </Tooltip>
 
-      <Separator className="h-6 mx-1 shrink-0" orientation="vertical" />
+      <Separator className="mx-1 h-6 shrink-0" orientation="vertical" />
 
       {/* Clear Formatting */}
       <Tooltip>

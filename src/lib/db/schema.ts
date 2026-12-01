@@ -22,7 +22,10 @@ export const notesTable = pgTable(
       .references(() => usersTable.clerkId, { onDelete: 'cascade' }),
     title: text('title').notNull(),
     summary: text('summary').notNull(),
-    keywords: text('keywords').array().notNull().default(sql`ARRAY[]::text[]`),
+    keywords: text('keywords')
+      .array()
+      .notNull()
+      .default(sql`ARRAY[]::text[]`),
     content: text('content').notNull(),
     shared: boolean('shared').notNull().default(false),
     public: boolean('public').notNull().default(false),

@@ -1,7 +1,9 @@
-import { Plus } from 'lucide-react';
 import type { Metadata } from 'next';
+
+import { Plus } from 'lucide-react';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
+
 import { getUserDashboardData } from '@/features/user/data-access/user';
 import { getCurrentUser } from '@/lib/auth';
 import { ActivityFeed } from '@/lib/components/dashboard/ActivityFeed';
@@ -24,10 +26,10 @@ export default async function DashboardPage() {
   const { firstName, recentNotes, totalCreations, activityOverview } = await getUserDashboardData(userId);
 
   return (
-    <div className="w-full mx-auto px-4 py-8 space-y-8">
-      <div className="flex flex-col sm:flex-row justify-between items-center gap-4 sm:gap-0">
+    <div className="mx-auto w-full space-y-8 px-4 py-8">
+      <div className="flex flex-col items-center justify-between gap-4 sm:flex-row sm:gap-0">
         <WelcomeSection firstName={firstName} />
-        <Button asChild className="gap-2 w-full sm:w-auto">
+        <Button asChild className="w-full gap-2 sm:w-auto">
           <Link className="flex items-center justify-center" href="/prompt">
             <Plus className="h-4 w-4" />
             New Note

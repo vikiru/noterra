@@ -17,7 +17,7 @@ export async function FlashcardListView({ noteId, showUserActions = true }: Flas
 
   return (
     <ScrollArea className="h-[calc(100vh-20rem)] pr-4">
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 pb-4">
+      <div className="grid gap-4 pb-4 sm:grid-cols-2 lg:grid-cols-3">
         {cards.map((card) => (
           <FlashcardPreviewCard card={card} key={card.id} showUserActions={showUserActions} />
         ))}

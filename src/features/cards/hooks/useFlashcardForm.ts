@@ -4,9 +4,11 @@ import { useAuth } from '@clerk/nextjs';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { toast } from 'sonner';
+
+import type { Flashcard, FlashcardCreate } from '@/features/cards/types/flashcard';
+
 import { createFlashcard, updateFlashcard } from '@/features/cards/actions/flashcard';
 import { insertFlashcardSchema } from '@/features/cards/schema/flashcardSchema';
-import type { Flashcard, FlashcardCreate } from '@/features/cards/types/flashcard';
 import { validateData } from '@/lib/utils/validateData';
 
 type UseFlashcardFormProps = {

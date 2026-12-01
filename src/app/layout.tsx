@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Inter, JetBrains_Mono, Plus_Jakarta_Sans, Syne } from 'next/font/google';
 import { Toaster } from 'sonner';
+
 import ClerkProvider from '@/lib/components/providers/ClerkProvider';
 import ThemeProvider from '@/lib/components/providers/ThemeProvider';
 

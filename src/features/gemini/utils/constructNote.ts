@@ -1,6 +1,7 @@
 import type { GeminiResponse } from '@/features/gemini/types/geminiResponse';
-import { combineHTML } from '@/features/gemini/utils/combineHTML';
 import type { NoteCreate } from '@/features/notes/types/notes';
+
+import { combineHTML } from '@/features/gemini/utils/combineHTML';
 
 export function constructNote(geminiResponse: GeminiResponse, authorId: string) {
   const noteContent = combineHTML(geminiResponse.notes_contents);

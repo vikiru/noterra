@@ -2,6 +2,7 @@
 
 import { Plus } from 'lucide-react';
 import { useState } from 'react';
+
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { FlashcardFormDialog } from '@/features/cards/components/FlashcardFormDialog';
@@ -23,7 +24,7 @@ export function AddFlashcardButton({ noteId, currentCount }: AddFlashcardButtonP
       </Badge>
 
       <Button
-        className="w-full sm:w-auto shadow-sm"
+        className="w-full shadow-sm sm:w-auto"
         disabled={isLimitReached}
         onClick={() => setIsDialogOpen(true)}
         title={isLimitReached ? 'Maximum flashcard limit reached' : 'Add new flashcard'}

@@ -1,4 +1,5 @@
 import { Eye } from 'lucide-react';
+
 import { useEditorVisibilityDialog } from '@/features/editor/hooks/useEditorVisibilityDialog';
 import { VisibilityCard } from '@/features/share/components/VisibilityCard';
 import { Button } from '@/lib/components/ui/button';
@@ -32,7 +33,7 @@ export function EditorVisibilityDialog({ initialState, onSave }: EditorVisibilit
     <Dialog onOpenChange={setOpen} open={open}>
       <DialogTrigger asChild>
         <Button size="sm" variant="outline">
-          <Eye className="w-4 h-4 mr-2" />
+          <Eye className="mr-2 h-4 w-4" />
           Visibility
         </Button>
       </DialogTrigger>

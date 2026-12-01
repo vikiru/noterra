@@ -1,7 +1,9 @@
 'use client';
 
-import parse from 'html-react-parser';
 import type { RefObject } from 'react';
+
+import parse from 'html-react-parser';
+
 import { useMermaidRender } from '@/features/notes/hooks/useMermaidRender';
 
 type NoteContentProps = {
@@ -14,7 +16,7 @@ export function NoteContent({ content, contentRef }: NoteContentProps) {
 
   return (
     <section
-      className="max-w-none prose prose-note bg-background px-6 pb-2 pt-1 dark:prose-invert rounded-lg print:text-black print:dark:prose"
+      className="prose max-w-none rounded-lg bg-background px-6 pt-1 pb-2 prose-note dark:prose-invert print:text-black print:dark:prose"
       id="note-content"
       ref={contentRef}
     >

@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
+
 import { redirect } from 'next/navigation';
+
 import { DASHBOARD_ROUTE } from '@/constants/route';
 import { findUserById } from '@/features/user/data-access/user';
 import { getCurrentUser } from '@/lib/auth';

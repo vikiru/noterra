@@ -65,7 +65,7 @@ export function ShareNoteDialog({ noteId, shareToken, username, visibility }: Sh
         </Button>
       </DialogTrigger>
 
-      <DialogContent className="sm:max-w-md p-0 gap-0 overflow-hidden border-neutral-200 dark:border-neutral-800">
+      <DialogContent className="gap-0 overflow-hidden border-neutral-200 p-0 sm:max-w-md dark:border-neutral-800">
         <DialogHeader className="px-6 pt-6 pb-4">
           <DialogTitle className="text-xl font-semibold">Share Note</DialogTitle>
           <DialogDescription className="text-neutral-500 dark:text-neutral-400">
@@ -73,7 +73,7 @@ export function ShareNoteDialog({ noteId, shareToken, username, visibility }: Sh
           </DialogDescription>
         </DialogHeader>
 
-        <div className="px-6 py-2 space-y-6">
+        <div className="space-y-6 px-6 py-2">
           <VisibilityCard setState={setVisibilityState} state={visibilityState} />
 
           {(isPublic || isShared) && (
@@ -88,7 +88,7 @@ export function ShareNoteDialog({ noteId, shareToken, username, visibility }: Sh
           )}
         </div>
 
-        <DialogFooter className="px-6 py-4 bg-neutral-50 dark:bg-neutral-900/50 border-t border-neutral-200 dark:border-neutral-800 gap-2">
+        <DialogFooter className="gap-2 border-t border-neutral-200 bg-neutral-50 px-6 py-4 dark:border-neutral-800 dark:bg-neutral-900/50">
           <DialogClose asChild>
             <Button className="h-9" variant="outline">
               Cancel

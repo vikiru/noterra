@@ -1,4 +1,5 @@
 import { BookOpen } from 'lucide-react';
+
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from '@/lib/components/ui/empty';
 
 export function EmptyNoteFlashcardsState() {
@@ -6,7 +7,7 @@ export function EmptyNoteFlashcardsState() {
     <div className="py-12">
       <Empty>
         <EmptyMedia>
-          <BookOpen className="size-6 text-muted-foreground" />
+          <BookOpen className="text-muted-foreground size-6" />
         </EmptyMedia>
         <EmptyHeader>
           <EmptyTitle>No flashcards yet</EmptyTitle>

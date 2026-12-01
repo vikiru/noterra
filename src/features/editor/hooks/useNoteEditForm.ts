@@ -1,10 +1,13 @@
 'use client';
 
 import type { Editor } from '@tiptap/react';
+
 import { useRouter } from 'next/navigation';
 import { useTransition } from 'react';
 import { toast } from 'sonner';
+
 import type { NoteEditorData } from '@/features/editor/types/NoteEditorData';
+
 import { saveNoteChanges } from '@/features/notes/actions/notes';
 import { NOTES_ROUTE } from '@/lib/constants/route';
 

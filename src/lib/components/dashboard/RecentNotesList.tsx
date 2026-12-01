@@ -1,7 +1,9 @@
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+
 import type { NoteMetadata } from '@/features/notes/types/noteMetadata';
+
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { EmptyNotesState } from '@/lib/components/dashboard/EmptyNotesState';
 import { RecentNoteItem } from '@/lib/components/dashboard/RecentNoteItem';
 import { Button } from '@/lib/components/ui/button';

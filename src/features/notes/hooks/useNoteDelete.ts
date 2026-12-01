@@ -2,6 +2,7 @@
 
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
+
 import { deleteNote } from '@/features/notes/actions/notes';
 import { useDelete } from '@/lib/hooks/useDelete';
 

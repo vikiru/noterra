@@ -2,9 +2,11 @@
 import { auth } from '@clerk/nextjs/server';
 import { redirect } from 'next/navigation';
 import { cache } from 'react';
+
+import type { AccessPrivilege } from '@/lib/types/AccessPrivilege';
+
 import { SIGNIN_ROUTE } from '@/constants/route';
 import { findNoteWithCardsById } from '@/features/notes/data-access/notes';
-import type { AccessPrivilege } from '@/lib/types/AccessPrivilege';
 
 export const getCurrentUser = cache(async function getCurrentUser() {
   try {

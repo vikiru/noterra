@@ -1,5 +1,6 @@
-import superjson from 'superjson';
 import type { PersistStorage, StorageValue } from 'zustand/middleware';
+
+import superjson from 'superjson';
 
 export function createCustomStorage<T>(): PersistStorage<T> {
   return {

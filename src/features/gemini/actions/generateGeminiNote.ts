@@ -1,10 +1,11 @@
 'use server';
 
+import type { GeminiResponse } from '@/gemini/types/geminiResponse';
+import type { ResponseData } from '@/lib/types/ResponseData';
+
 import { genAI, generationConfig, model } from '@/gemini/config';
 import { promptSchema } from '@/gemini/schema/promptSchema';
-import type { GeminiResponse } from '@/gemini/types/geminiResponse';
 import { getCurrentUser } from '@/lib/auth';
-import type { ResponseData } from '@/lib/types/ResponseData';
 import { validateData } from '@/lib/utils/validateData';
 
 export async function generateGeminiNote(prompt: string): Promise<ResponseData<GeminiResponse>> {

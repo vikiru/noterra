@@ -1,5 +1,6 @@
 import { useTransition } from 'react';
 import { toast } from 'sonner';
+
 import { updateNoteVisibilityAction } from '@/features/notes/actions/notes';
 
 type UseShareNoteProps = {

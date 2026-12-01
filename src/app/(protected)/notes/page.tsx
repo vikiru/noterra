@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
+
 import { redirect } from 'next/navigation';
+
 import { NotesList } from '@/features/notes/components/NotesList';
 import { findNoteMetadata } from '@/features/notes/data-access/notes';
 import { getCurrentUser } from '@/lib/auth';

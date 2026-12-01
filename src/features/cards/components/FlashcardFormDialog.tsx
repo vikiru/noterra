@@ -1,11 +1,13 @@
 'use client';
 
 import { Loader2 } from 'lucide-react';
+
+import type { Flashcard } from '@/features/cards/types/flashcard';
+
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { useFlashcardForm } from '@/features/cards/hooks/useFlashcardForm';
-import type { Flashcard } from '@/features/cards/types/flashcard';
 import {
   Dialog,
   DialogContent,
@@ -74,7 +76,7 @@ export function FlashcardFormDialog({ open, onOpenChange, noteId, initialData }:
               Cancel
             </Button>
             <Button disabled={loading} type="submit">
-              {loading && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
+              {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
               {isEditMode ? 'Update' : 'Create'}
             </Button>
           </DialogFooter>

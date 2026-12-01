@@ -1,4 +1,5 @@
 import type z from 'zod';
+
 import type { insertNoteSchema, selectNoteSchema, updateNoteSchema } from '@/features/notes/schema/noteSchema';
 
 export type Note = z.infer<typeof selectNoteSchema>;

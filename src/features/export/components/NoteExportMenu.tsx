@@ -1,9 +1,11 @@
 'use client';
 
+import type { RefObject } from 'react';
+
 import { ChevronDown, Eye, FileDown, FileText, MoreVertical, Trash2 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import type { RefObject } from 'react';
+
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu,
@@ -53,7 +55,7 @@ export function NoteExportMenu({
           </Button>
         ) : (
           <Button size="sm" variant={'outline'}>
-            <div className="px-2 flex items-center gap-2">
+            <div className="flex items-center gap-2 px-2">
               <FileDown className="h-4 w-4" />
               Export
             </div>

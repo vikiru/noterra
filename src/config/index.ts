@@ -1,4 +1,5 @@
 import z from 'zod';
+
 import '../../envConfig.ts';
 import { validateData } from '../lib/utils/validateData';
 

@@ -1,10 +1,12 @@
 import { desc, eq, sql } from 'drizzle-orm';
+
+import type { TotalCreations } from '@/user/types/totalCreations';
+import type { UserCreate, UserUpdate } from '@/user/types/user';
+
 import { db } from '@/db/index';
 import { findCardSets } from '@/features/cards/data-access/flashcard';
 import { findPublicNotesByUserId, findRecentUserNotes } from '@/features/notes/data-access/notes';
 import { flashcardsTable, notesTable, usersTable } from '@/lib/db/schema';
-import type { TotalCreations } from '@/user/types/totalCreations';
-import type { UserCreate, UserUpdate } from '@/user/types/user';
 
 export async function insertUser(user: UserCreate) {
   const result = await db.insert(usersTable).values(user).returning();
@@ -161,8 +163,14 @@ export async function getUserProfilePageData(userId: string) {
 
 export async function getUserStats(userId: string) {
   const [notes, flashcards] = await Promise.all([
-    db.select({ count: sql<number>`COUNT(*)` }).from(notesTable).where(eq(notesTable.authorId, userId)),
-    db.select({ count: sql<number>`COUNT(*)` }).from(flashcardsTable).where(eq(flashcardsTable.authorId, userId)),
+    db
+      .select({ count: sql<number>`COUNT(*)` })
+      .from(notesTable)
+      .where(eq(notesTable.authorId, userId)),
+    db
+      .select({ count: sql<number>`COUNT(*)` })
+      .from(flashcardsTable)
+      .where(eq(flashcardsTable.authorId, userId)),
   ]);
   return {
     notes: notes[0]?.count ?? 0,

@@ -1,7 +1,9 @@
 import { Globe, Lock } from 'lucide-react';
 import { DateTime } from 'luxon';
-import { Badge } from '@/components/ui/badge';
+
 import type { Note } from '@/features/notes/types/notes';
+
+import { Badge } from '@/components/ui/badge';
 
 type NoteHeaderProps = {
   note: Pick<Note, 'title' | 'createdAt' | 'public' | 'keywords'> & {
@@ -17,9 +19,9 @@ export function NoteHeader({ note }: NoteHeaderProps) {
 
   return (
     <section className="mb-2 print:mt-2" id="note-header">
-      <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-3 font-heading">{note.title}</h1>
+      <h1 className="font-heading mb-3 text-2xl font-bold tracking-tight sm:text-3xl">{note.title}</h1>
 
-      <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-3 font-body">
+      <div className="text-muted-foreground font-body mb-3 flex flex-wrap items-center gap-4 text-sm">
         <div>
           <span className="font-medium">{authorName}</span>
           <span className="mx-2">•</span>

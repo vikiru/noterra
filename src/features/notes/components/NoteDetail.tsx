@@ -3,11 +3,13 @@
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { useRef } from 'react';
+
+import type { Note } from '@/features/notes/types/notes';
+
 import { NoteEditButton } from '@/features/editor/components/NoteEditButton';
 import { NoteExportMenu } from '@/features/export/components/NoteExportMenu';
 import { NoteContent } from '@/features/notes/components/NoteContent';
 import { NoteHeader } from '@/features/notes/components/NoteHeader';
-import type { Note } from '@/features/notes/types/notes';
 import { ShareNoteDialog } from '@/features/share/components/ShareNoteDialog';
 import { Button } from '@/lib/components/ui/button';
 
@@ -28,8 +30,8 @@ export function NoteDetail({ note, showUserActions, showFlashcardButton }: NoteD
   };
 
   return (
-    <section className="container max-w-6xl mx-auto px-3 sm:px-4 py-6 sm:py-8" id="note-ctr">
-      <section className="flex justify-between items-center mb-6 -my-4" id="actions">
+    <section className="container mx-auto max-w-6xl px-3 py-6 sm:px-4 sm:py-8" id="note-ctr">
+      <section className="-my-4 mb-6 flex items-center justify-between" id="actions">
         {showUserActions ? (
           <>
             <div className="flex items-center gap-2">

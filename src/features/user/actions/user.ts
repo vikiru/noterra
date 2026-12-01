@@ -1,10 +1,11 @@
 'use server';
 
+import type { User, UserCreate, UserUpdate } from '@/user/types/user';
+
 import { selectUserSchema } from '@/features/user/schema/userSchema';
 import { checkOwnership } from '@/lib/auth';
 import { validateData } from '@/lib/utils/validateData';
 import { insertUser, updateUser } from '@/user/data-access/user';
-import type { User, UserCreate, UserUpdate } from '@/user/types/user';
 
 export async function createUser(user: UserCreate) {
   try {

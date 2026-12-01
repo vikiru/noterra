@@ -1,6 +1,7 @@
 'use client';
 
 import { Info } from 'lucide-react';
+
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -57,7 +58,7 @@ export function EditorMetadataDialog({
     <Dialog onOpenChange={setOpen} open={open}>
       <DialogTrigger asChild>
         <Button size="sm" variant="outline">
-          <Info className="w-4 h-4" />
+          <Info className="h-4 w-4" />
           Metadata
         </Button>
       </DialogTrigger>

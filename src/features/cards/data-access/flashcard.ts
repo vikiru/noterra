@@ -1,9 +1,11 @@
 'use server';
 import { and, eq, sql } from 'drizzle-orm';
+
 import type { Flashcard, FlashcardCreate } from '@/cards/types/flashcard';
+import type { FlashcardSet } from '@/features/cards/types/flashcardSet';
+
 import { db } from '@/db/index';
 import { flashcardsTable, notesTable } from '@/db/schema';
-import type { FlashcardSet } from '@/features/cards/types/flashcardSet';
 
 export async function insertCard(card: FlashcardCreate): Promise<Flashcard> {
   const result: Flashcard[] = await db.insert(flashcardsTable).values(card).returning();

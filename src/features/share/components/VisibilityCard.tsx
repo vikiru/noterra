@@ -31,7 +31,7 @@ export function VisibilityCard({ state, setState }: VisibilityCardProps) {
   };
 
   return (
-    <Card className="shadow-sm border-neutral-200 dark:border-neutral-800 bg-transparent">
+    <Card className="border-neutral-200 bg-transparent shadow-sm dark:border-neutral-800">
       <CardContent className="grid gap-4 pt-4">
         <div className="flex items-center justify-between space-x-2">
           <div className="flex flex-col gap-1">
@@ -52,7 +52,7 @@ export function VisibilityCard({ state, setState }: VisibilityCardProps) {
         <div
           className={cn(
             'flex items-center justify-between space-x-2 transition-opacity duration-200',
-            isPublic && 'opacity-50 pointer-events-none',
+            isPublic && 'pointer-events-none opacity-50',
           )}
         >
           <div className="flex flex-col gap-1">

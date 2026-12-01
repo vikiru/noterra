@@ -1,9 +1,11 @@
 import { CalendarDays, MapPin } from 'lucide-react';
 import { DateTime } from 'luxon';
+
+import type { TotalCreations } from '@/user/types/totalCreations';
+
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Card } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
-import type { TotalCreations } from '@/user/types/totalCreations';
 
 type ProfileHeaderProps = {
   userProfile: {
@@ -25,28 +27,28 @@ export function ProfileHeader({ userProfile, totalCreations }: ProfileHeaderProp
   });
 
   return (
-    <div className="w-full lg:w-80 shrink-0">
+    <div className="w-full shrink-0 lg:w-80">
       <Card className="sticky top-8">
         <div className="p-6 text-center">
-          <Avatar className="h-24 w-24 mx-auto mb-4 border-2 border-black dark:border-white">
-            <AvatarFallback className="text-2xl bg-primary/10">{initials}</AvatarFallback>
+          <Avatar className="mx-auto mb-4 h-24 w-24 border-2 border-black dark:border-white">
+            <AvatarFallback className="bg-primary/10 text-2xl">{initials}</AvatarFallback>
           </Avatar>
           <h2 className="text-xl font-bold">
             {userProfile.firstName} {userProfile.lastName}
           </h2>
           <p className="text-muted-foreground">@{userProfile.username}</p>
 
-          {userProfile.bio && <p className="mt-4 text-sm text-muted-foreground">{userProfile.bio}</p>}
+          {userProfile.bio && <p className="text-muted-foreground mt-4 text-sm">{userProfile.bio}</p>}
 
           <div className="mt-6 space-y-3 text-left">
             {userProfile.country && (
               <div className="flex items-center">
-                <MapPin className="h-4 w-4 mr-2 text-muted-foreground" />
+                <MapPin className="text-muted-foreground mr-2 h-4 w-4" />
                 <span className="text-sm">{userProfile.country}</span>
               </div>
             )}
             <div className="flex items-center">
-              <CalendarDays className="h-4 w-4 mr-2 text-muted-foreground" />
+              <CalendarDays className="text-muted-foreground mr-2 h-4 w-4" />
               <span className="text-sm">Member since {memberSince}</span>
             </div>
           </div>
@@ -56,11 +58,11 @@ export function ProfileHeader({ userProfile, totalCreations }: ProfileHeaderProp
           <div className="grid grid-cols-2 gap-4">
             <div className="text-center">
               <p className="text-2xl font-bold">{totalCreations.notes}</p>
-              <p className="text-sm text-muted-foreground">Notes</p>
+              <p className="text-muted-foreground text-sm">Notes</p>
             </div>
             <div className="text-center">
               <p className="text-2xl font-bold">{totalCreations.flashcards}</p>
-              <p className="text-sm text-muted-foreground">Flashcards</p>
+              <p className="text-muted-foreground text-sm">Flashcards</p>
             </div>
           </div>
         </div>

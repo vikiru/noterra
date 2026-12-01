@@ -1,6 +1,8 @@
 import { BookOpen, FileText } from 'lucide-react';
-import { StatsCard } from '@/lib/components/dashboard/StatsCard';
+
 import type { TotalCreations } from '@/user/types/totalCreations';
+
+import { StatsCard } from '@/lib/components/dashboard/StatsCard';
 
 type DashboardStatsProps = {
   totalCreations: TotalCreations;

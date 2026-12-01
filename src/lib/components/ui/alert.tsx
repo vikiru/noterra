@@ -1,16 +1,17 @@
-import { cva, type VariantProps } from 'class-variance-authority';
 import type * as React from 'react';
+
+import { cva, type VariantProps } from 'class-variance-authority';
 
 import { cn } from '@/utils/cn';
 
 const alertVariants = cva(
-  'relative w-full rounded-lg border border-neutral-200 px-4 py-3 text-sm grid has-[>svg]:grid-cols-[calc(var(--spacing)*4)_1fr] grid-cols-[0_1fr] has-[>svg]:gap-x-3 gap-y-0.5 items-start [&>svg]:size-4 [&>svg]:translate-y-0.5 [&>svg]:text-current dark:border-neutral-800',
+  'relative grid w-full grid-cols-[0_1fr] items-start gap-y-0.5 rounded-lg border border-neutral-200 px-4 py-3 text-sm has-[>svg]:grid-cols-[calc(var(--spacing)*4)_1fr] has-[>svg]:gap-x-3 dark:border-neutral-800 [&>svg]:size-4 [&>svg]:translate-y-0.5 [&>svg]:text-current',
   {
     variants: {
       variant: {
         default: 'bg-white text-neutral-950 dark:bg-neutral-950 dark:text-neutral-50',
         destructive:
-          'text-red-500 bg-white [&>svg]:text-current *:data-[slot=alert-description]:text-red-500/90 dark:text-red-900 dark:bg-neutral-950 dark:*:data-[slot=alert-description]:text-red-900/90',
+          'bg-white text-red-500 *:data-[slot=alert-description]:text-red-500/90 dark:bg-neutral-950 dark:text-red-900 dark:*:data-[slot=alert-description]:text-red-900/90 [&>svg]:text-current',
       },
     },
     defaultVariants: {

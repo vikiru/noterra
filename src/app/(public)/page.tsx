@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+
 import { LandingFeatures } from '@/lib/components/landing/LandingFeatures';
 import { LandingHero } from '@/lib/components/landing/LandingHero';
 import { Footer } from '@/lib/components/layout/Footer';
