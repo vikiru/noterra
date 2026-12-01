@@ -43,7 +43,7 @@
 
 - Generate comprehensive notes and flashcards based on given user prompts - powered by [Gemini 2.5 Flash](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash)
 - Mermaid.js diagram rendering via [Mermaid](https://mermaid.js.org/)
-- Powerful note editing functionality (including undo/redo) powered by [TipTap Editor](https://tiptap.dev)
+- Powerful note editing functionality (including undo/redo) powered by [Tiptap Editor](https://tiptap.dev)
 - User authentication and authorization powered by [Clerk](https://clerk.com/)
 - Manage the visibility of notes and flashcards:
   - Mark notes as public or private
@@ -53,7 +53,7 @@
 
 ## 🛠️ Tech Stack
 
-- Frontend: [TypeScript](https://www.typescriptlang.org/), [Next.js](https://nextjs.org/), [React](https://reactjs.org/), [shadcn/ui](https://ui.shadcn.com/), [Lucide React Icons](https://lucide.dev/), [Tailwind CSS](https://tailwindcss.com/), [Mermaid](https://mermaid.js.org/), [TipTap](https://tiptap.dev)
+- Frontend: [TypeScript](https://www.typescriptlang.org/), [Next.js](https://nextjs.org/), [React](https://reactjs.org/), [shadcn/ui](https://ui.shadcn.com/), [Lucide React Icons](https://lucide.dev/), [Tailwind CSS](https://tailwindcss.com/), [Mermaid](https://mermaid.js.org/), [Tiptap](https://tiptap.dev)
 
 - Backend: [Node.js](https://nodejs.org/), [Drizzle ORM](https://orm.drizzle.team/), [PostgreSQL](https://www.postgresql.org/), [Zod](https://zod.dev/), [Clerk](https://clerk.com/), [Google Gemini](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash)
 
