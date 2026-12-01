@@ -1,10 +1,12 @@
 {
   "$schema": "https://unpkg.com/knip@5/schema.json",
-  "project": ["tsconfig.json"],
-  "entry": ["src/**/*.{js,mjs,cjs,ts,jsx,tsx,css}", "*.{js,mjs,cjs,ts,jsx,tsx}"],
+  "project": ["src/**/*.{ts,tsx,js,jsx,css}", "*.{mjs,cjs,ts}", "!src/lib/db/migrations/**"],
+  "entry": ["src/app/globals.css", "drizzle.config.ts"],
   "ignoreExportsUsedInFile": {
     "interface": true,
     "type": true
   },
-  "tags": ["-lintignore"]
+  "tags": ["-lintignore"],
+  "drizzle": false,
+  "ignoreDependencies": ["tsrs", "oxlint-tailwindcss"]
 }

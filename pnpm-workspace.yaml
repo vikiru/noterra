@@ -1,11 +1,15 @@
-onlyBuiltDependencies:
-  - '@clerk/shared'
-  - '@tailwindcss/oxide'
-  - core-js
-  - esbuild
-  - lefthook
-  - sharp
-  - workerd
+minimumReleaseAge: 10080
+
+allowBuilds:
+  '@clerk/shared': true
+  '@google/genai': false
+  '@tailwindcss/oxide': true
+  core-js: true
+  esbuild: true
+  lefthook: true
+  protobufjs: false
+  sharp: true
+  workerd: true
 overrides:
   drizzle-orm@<0.45.2: '>=0.45.2'
   esbuild@<=0.24.2: '>=0.25.0'

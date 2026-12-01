@@ -1,8 +1,8 @@
 {
   "name": "noterra",
-  "description": "An AI-powered learning tool to breakdown complex topics into easy-to-understand and remember notes/flashcards.",
   "version": "1.0.0",
   "private": true,
+  "description": "An AI-powered learning tool to breakdown complex topics into easy-to-understand and remember notes/flashcards.",
   "license": "MIT",
   "author": "Visakan Kirubakaran",
   "scripts": {
@@ -10,19 +10,18 @@
     "dev": "next dev --turbopack",
     "start": "next start",
     "analyze": "ANALYZE=true next build",
-    "lint": "biome lint",
-    "format": "biome check --write",
+    "lint": "oxlint",
+    "format": "oxfmt --write",
     "studio": "drizzle-kit studio",
     "typecheck": "tsgo --noEmit",
     "unused": "knip",
-    "postinstall": "lefthook install"
-  },
-  "overrides": {
-    "esbuild": "0.25.12"
+    "postinstall": "lefthook install",
+    "lint:typecheck": "oxlint --type-aware --type-check",
+    "format:check": "oxfmt --check",
+    "check": "pnpm format:check && pnpm lint:typecheck"
   },
   "dependencies": {
     "@2toad/profanity": "^3.3.0",
-    "@biomejs/biome": "^2.4.14",
     "@clerk/nextjs": "^6.39.3",
     "@clerk/themes": "^2.4.57",
     "@dnd-kit/core": "^6.3.1",
@@ -113,12 +112,21 @@
     "drizzle-kit": "^0.31.10",
     "knip": "^5.88.1",
     "lefthook": "^2.1.6",
+    "oxfmt": "^0.78.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tailwindcss": "^1.17.2",
+    "postcss": "^8.5.13",
     "react-scan": "^0.4.3",
     "semantic-release": "^24.2.9",
     "tailwindcss": "^4.2.4",
     "tailwindcss-debug-screens": "^3.0.1",
     "tailwindcss-scrollbar": "^0.1.0",
+    "tsrs": "7.1.0-beta.tsrs5",
     "tsx": "^4.21.0",
     "zod": "^4.4.2"
-  }
+  },
+  "overrides": {
+    "esbuild": "0.25.12"
+  },
+  "packageManager": "pnpm@11.20.0"
 }

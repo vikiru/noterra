@@ -10,8 +10,8 @@
   <a href="https://github.com/vikiru/noterra/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-aqua" alt="MIT License Badge"/>
   </a>
-  <a href="https://biomejs.dev">
-    <img alt="Static Badge" src="https://img.shields.io/badge/Formatted_with-Biome-60a5fa?style=flat&logo=biome">
+  <a href="https://oxc.rs/docs/guide/usage/formatter.html">
+    <img alt="Formatted with Oxfmt" src="https://img.shields.io/badge/Formatted_with-Oxfmt-60a5fa?style=flat">
   </a>
   <a href="https://github.com/vikiru/noterra/releases">
     <img src="https://img.shields.io/github/v/release/vikiru/noterra" alt="Release"/>
@@ -156,19 +156,25 @@ pnpm start
 pnpm studio
 ```
 
-5. Lint files using [Biome](https://biomejs.dev).
+5. Lint files using [Oxlint](https://oxc.rs/docs/guide/usage/linter.html).
 
 ```bash
 pnpm lint
 ```
 
-6. Format files using [Biome](https://biomejs.dev).
+6. Format files using [Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html).
 
 ```bash
 pnpm format
 ```
 
-7. Run TypeScript type checks without emitting files.
+7. Run the combined formatting, type-aware lint, and type diagnostics checks.
+
+```bash
+pnpm check
+```
+
+8. Run the standalone TypeScript check for full project coverage.
 
 ```bash
 pnpm typecheck
