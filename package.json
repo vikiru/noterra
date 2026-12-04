@@ -110,7 +110,7 @@
     "@types/turndown": "^5.0.6",
     "@typescript/native-preview": "7.0.0-dev.20251220.1",
     "drizzle-kit": "^0.31.10",
-    "knip": "^5.88.1",
+    "knip": "^6.48.0",
     "lefthook": "^2.1.6",
     "oxfmt": "^0.78.0",
     "oxlint": "^1.95.0",
